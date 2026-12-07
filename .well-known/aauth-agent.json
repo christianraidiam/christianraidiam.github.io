@@ -1,0 +1,6 @@
+{
+  "issuer": "https://christianraidiam.github.io",
+  "jwks_uri": "https://christianraidiam.github.io/.well-known/jwks.json",
+  "client_name": "christianraidiam",
+  "logo_uri": "https://avatars.githubusercontent.com/u/108681960?v=4"
+}

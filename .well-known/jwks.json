@@ -1,0 +1,17 @@
+{
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "2ljbR3yKp0DVibfSgEb0J59plZTz-7d1bAuFCQaQamE",
+      "y": "kJn13TBTVJie1bcRwQ2XZC9GM9g6CK3vpdiW8pqqTw0",
+      "kid": "2026-12-07_cb3",
+      "use": "sig",
+      "alg": "ES256",
+      "aauth": {
+        "device": "christian-eloysio",
+        "created": "2026-12-07"
+      }
+    }
+  ]
+}
